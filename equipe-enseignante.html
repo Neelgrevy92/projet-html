@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Équipe Enseignante — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/equipe-enseignante.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html" class="active">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-users"></i> Équipe enseignante</h1>
+    <p>Nos enseignants-chercheurs, intervenants professionnels et équipe administrative.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Barre de recherche + contrôles -->
+    <div class="team-controls fade-in">
+      <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchInput" placeholder="Rechercher un enseignant…">
+        <button id="clearSearch" style="display:none"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="filter-btns">
+        <button class="filter-btn active" data-cat="all">Tous <span class="count" id="countAll"></span></button>
+        <button class="filter-btn" data-cat="chercheur">Enseignants-Chercheurs</button>
+        <button class="filter-btn" data-cat="intervenant">Intervenants</button>
+        <button class="filter-btn" data-cat="administration">Administration</button>
+      </div>
+      <div class="view-toggle">
+        <button class="view-btn active" id="btnGrid" title="Grille"><i class="fas fa-th"></i></button>
+        <button class="view-btn" id="btnCarousel" title="Carousel"><i class="fas fa-film"></i></button>
+      </div>
+    </div>
+
+    <!-- Grille de cartes -->
+    <div id="gridView" class="team-grid">
+      <!-- cards injectées par JS -->
+    </div>
+
+    <!-- Carousel -->
+    <div id="carouselView" class="carousel-wrap" style="display:none">
+      <button class="car-btn" id="carPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="carousel-track-wrap">
+        <div class="carousel-track" id="carTrack"></div>
+      </div>
+      <button class="car-btn" id="carNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <p class="no-result" id="noResult" style="display:none">
+      <i class="fas fa-search"></i> Aucun résultat pour cette recherche.
+    </p>
+
+    <div class="espace-link fade-in">
+      <a href="espace-enseignant.html" class="btn btn-outline">
+        <i class="fas fa-lock"></i> Accéder à l'Espace Enseignant
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Modal profil -->
+<div class="modal-overlay" id="profileModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="modalName">Profil</h3>
+      <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Adresse</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/equipe-enseignante.js"></script>
+</body>
+</html>

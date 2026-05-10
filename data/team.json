@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nom": "Alexandre Martin",
+    "role": "Chef de projet",
+    "initiales": "AM",
+    "couleur": "#0d1b6e",
+    "description": "Responsable de l'architecture du site et de la coordination entre les membres. A géré la conception des maquettes, l'intégration HTML/CSS et la logique JavaScript des pages principales.",
+    "contributions": ["Architecture HTML/CSS", "Pages index & équipe", "Intégration responsive", "Coordination générale"]
+  },
+  {
+    "id": 2,
+    "nom": "Julie Nguyen",
+    "role": "Développeuse Full-Stack",
+    "initiales": "JN",
+    "couleur": "#e8370e",
+    "description": "En charge du développement JavaScript avancé : terminal interactif de la page contact, effets d'animation et intégration des données dynamiques.",
+    "contributions": ["Terminal cyber (contact.js)", "Animations & effets JS", "Espace enseignant (login)", "Page projets étudiants"]
+  }
+]

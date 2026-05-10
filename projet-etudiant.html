@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets Étudiants — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/projet-etudiant.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-code-branch"></i> Projets Étudiants</h1>
+    <p>Les réalisations phares de nos étudiants — code, créativité et innovation.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Filtres technos -->
+    <div class="proj-filters fade-in">
+      <button class="pf-btn active" data-tech="all"><i class="fas fa-th-large"></i> Tous</button>
+      <button class="pf-btn" data-tech="java"><i class="fab fa-java"></i> Java</button>
+      <button class="pf-btn" data-tech="python"><i class="fab fa-python"></i> Python</button>
+      <button class="pf-btn" data-tech="c"><i class="fas fa-terminal"></i> C</button>
+      <button class="pf-btn" data-tech="web"><i class="fas fa-globe"></i> Web</button>
+    </div>
+
+    <!-- Carousel principal -->
+    <div class="proj-carousel fade-in">
+      <button class="pcar-btn" id="pcarPrev"><i class="fas fa-chevron-left"></i></button>
+      <div class="pcar-track-wrap">
+        <div class="pcar-track" id="pcarTrack">
+
+          <article class="proj-card" data-tech="java python">
+            <div class="proj-thumb pt-blue" data-img-label="CampusBot AI">
+              <i class="fas fa-robot"></i>
+              <div class="proj-overlay">
+                <button class="lb-btn" data-title="CampusBot AI" data-desc="Interface web du chatbot de navigation campus.">
+                  <i class="fas fa-search-plus"></i> Agrandir
+                </button>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top">
+                <h3>CampusBot AI</h3>
+                <button class="like-btn" data-id="1"><i class="fas fa-heart"></i> <span class="like-count">24</span></button>
+              </div>
+              <p>Chatbot intelligent guidant les étudiants sur le campus : salles, horaires, événements. Propulsé par un modèle NLP maison.</p>
+              <div class="tech-tags">
+                <span class="tech-tag java">Java</span>
+                <span class="tech-tag python">Python</span>
+              </div>
+              <div class="proj-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card" data-tech="web">
+            <div class="proj-thumb pt-green" data-img-label="EcoTrack">
+              <i class="fas fa-leaf"></i>
+              <div class="proj-overlay">
+                <button class="lb-btn" data-title="EcoTrack" data-desc="Dashboard de suivi de l'empreinte carbone du campus.">
+                  <i class="fas fa-search-plus"></i> Agrandir
+                </button>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top">
+                <h3>EcoTrack</h3>
+                <button class="like-btn" data-id="2"><i class="fas fa-heart"></i> <span class="like-count">18</span></button>
+              </div>
+              <p>Application de suivi de l'empreinte carbone du campus. Tableaux de bord temps réel, alertes et suggestions éco-responsables.</p>
+              <div class="tech-tags">
+                <span class="tech-tag web">Web</span>
+              </div>
+              <div class="proj-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card" data-tech="c">
+            <div class="proj-thumb pt-red" data-img-label="GameZone 2D">
+              <i class="fas fa-gamepad"></i>
+              <div class="proj-overlay">
+                <button class="lb-btn" data-title="GameZone 2D" data-desc="Jeu de plateforme 2D développé en C++ avec SDL2.">
+                  <i class="fas fa-search-plus"></i> Agrandir
+                </button>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top">
+                <h3>GameZone 2D</h3>
+                <button class="like-btn" data-id="3"><i class="fas fa-heart"></i> <span class="like-count">41</span></button>
+              </div>
+              <p>Jeu de plateforme 2D avec moteur physique maison, 8 niveaux et éditeur de maps intégré. Développé en C++ avec SDL2.</p>
+              <div class="tech-tags">
+                <span class="tech-tag c">C</span>
+              </div>
+              <div class="proj-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card" data-tech="python c">
+            <div class="proj-thumb pt-purple" data-img-label="SmartCampus IoT">
+              <i class="fas fa-network-wired"></i>
+              <div class="proj-overlay">
+                <button class="lb-btn" data-title="SmartCampus IoT" data-desc="Gestion IoT des ressources du campus (température, occupation).">
+                  <i class="fas fa-search-plus"></i> Agrandir
+                </button>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top">
+                <h3>SmartCampus IoT</h3>
+                <button class="like-btn" data-id="4"><i class="fas fa-heart"></i> <span class="like-count">33</span></button>
+              </div>
+              <p>Plateforme IoT de gestion des ressources du campus : capteurs de température, détection d'occupation des salles, API REST.</p>
+              <div class="tech-tags">
+                <span class="tech-tag python">Python</span>
+                <span class="tech-tag c">C</span>
+              </div>
+              <div class="proj-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card" data-tech="web">
+            <div class="proj-thumb pt-teal" data-img-label="DevConnect">
+              <i class="fas fa-users-cog"></i>
+              <div class="proj-overlay">
+                <button class="lb-btn" data-title="DevConnect" data-desc="Réseau social pour développeurs EFREI — projets, compétences, recrutement.">
+                  <i class="fas fa-search-plus"></i> Agrandir
+                </button>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top">
+                <h3>DevConnect</h3>
+                <button class="like-btn" data-id="5"><i class="fas fa-heart"></i> <span class="like-count">29</span></button>
+              </div>
+              <p>Réseau social interne pour les développeurs EFREI : profils, projets collaboratifs, compétences et mise en relation avec des recruteurs.</p>
+              <div class="tech-tags">
+                <span class="tech-tag web">Web</span>
+              </div>
+              <div class="proj-actions">
+                <a href="#" class="btn btn-sm btn-primary"><i class="fab fa-github"></i> GitHub</a>
+                <a href="#" class="btn btn-sm btn-ghost"><i class="fas fa-external-link-alt"></i> Demo</a>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /pcar-track -->
+      </div>
+      <button class="pcar-btn" id="pcarNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Démo vidéo -->
+    <div class="video-section fade-in">
+      <h3><i class="fas fa-play-circle"></i> Démo — Hackathon EFREI 2026 présenté par Colas</h3>
+      <div class="video-wrap yt-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/_orBFE_iNmE"
+          title="Démo — Hackathon EFREI 2026 présenté par Colas"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose"><i class="fas fa-times"></i></button>
+  <div class="lb-content">
+    <div class="lb-img" id="lbImg"></div>
+    <div class="lb-info">
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Adresse</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/projet-etudiant.js"></script>
+</body>
+</html>

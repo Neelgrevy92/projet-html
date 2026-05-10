@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À Propos — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/a-propos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html" class="active">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-info-circle"></i> À Propos</h1>
+    <p>Le projet TI402, l'équipe derrière ce site et la mission du département.</p>
+  </div>
+</div>
+
+<!-- BANNER IMAGE -->
+<div class="about-banner">
+  <img src="static/images/eleevs_brainstorming.jpg" alt="Étudiants EFREI en session de brainstorming">
+  <div class="about-banner-overlay">
+    <img src="static/images/efrei_baniere_transparent_bg.png" alt="EFREI" class="about-banner-logo">
+  </div>
+</div>
+
+<!-- MISSION -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Notre mission</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="mission-grid fade-in">
+      <div class="mission-text">
+        <p>Le <strong>Département Informatique d'EFREI Paris</strong> forme depuis plus de 40 ans des ingénieurs du numérique capables de relever les défis technologiques les plus ambitieux.</p>
+        <p>Notre pédagogie s'appuie sur un équilibre entre <strong>fondamentaux académiques</strong> et <strong>pratique professionnelle</strong>, à travers des projets, des stages et des partenariats avec les plus grands acteurs du secteur.</p>
+        <p>Ce site a été conçu dans le cadre du module <strong>TI402 — Développement Web</strong>, avec pour objectif de maîtriser HTML5, CSS3 et JavaScript vanille.</p>
+      </div>
+      <div class="mission-badges">
+        <div class="mbadge"><i class="fas fa-code"></i><span>HTML5 / CSS3</span></div>
+        <div class="mbadge"><i class="fab fa-js-square"></i><span>JavaScript ES6+</span></div>
+        <div class="mbadge"><i class="fas fa-mobile-alt"></i><span>Responsive Design</span></div>
+        <div class="mbadge"><i class="fas fa-universal-access"></i><span>Accessibilité</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÉQUIPE PROJET (BENTO GRID) -->
+<section class="section" style="background:#fff; padding:4rem 0;">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>L'équipe du projet</h2>
+      <div class="underline"></div>
+      <p>Les membres de notre binôme, leurs rôles et contributions.</p>
+    </div>
+    <div class="bento-grid" id="bentoGrid">
+      <!-- Injecté par JS depuis team.json -->
+    </div>
+  </div>
+</section>
+
+<!-- FORMULAIRE DE CONTACT -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Nous écrire</h2>
+      <div class="underline"></div>
+      <p>Une question sur le projet ? Contactez directement l'équipe.</p>
+    </div>
+    <div class="about-form-wrap fade-in">
+      <form id="aboutForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label>Nom *</label>
+            <input type="text" id="aNom" placeholder="Votre nom" required>
+            <span class="err" id="aeNom"></span>
+          </div>
+          <div class="field">
+            <label>Email *</label>
+            <input type="email" id="aEmail" placeholder="votre@email.fr" required>
+            <span class="err" id="aeEmail"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label>Message *</label>
+          <textarea id="aMsg" rows="5" placeholder="Votre message…" required></textarea>
+          <span class="err" id="aeMsg"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i> Envoyer
+        </button>
+        <p class="form-success" id="aboutSuccess" style="display:none">
+          <i class="fas fa-check-circle"></i> Message reçu ! Merci.
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL MEMBRE -->
+<div class="modal-overlay" id="memberModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="mModalName">Profil</h3>
+      <button class="modal-close" id="mModalClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="mModalBody"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li><li>info@efrei.fr</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/a-propos.js"></script>
+</body>
+</html>

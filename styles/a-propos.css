@@ -1,0 +1,133 @@
+/* ── PAGE HEADER ── */
+.page-header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff; padding: 3rem 1.5rem;
+}
+.page-header h1 { font-size: 1.9rem; font-weight: 800; margin-bottom: .4rem; }
+.page-header p  { color: rgba(255,255,255,.8); }
+
+/* ── ABOUT BANNER ── */
+.about-banner { position: relative; height: 260px; overflow: hidden; }
+.about-banner img:first-child { width: 100%; height: 100%; object-fit: cover; display: block; }
+.about-banner-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(13,27,110,.70), rgba(26,45,158,.55));
+  display: flex; align-items: center; justify-content: center; padding: 2rem;
+}
+.about-banner-logo { max-height: 90px; max-width: 320px; object-fit: contain; filter: brightness(0) invert(1); }
+
+/* ── MISSION ── */
+.mission-grid {
+  display: grid; grid-template-columns: 1fr 280px; gap: 3rem; align-items: start;
+}
+.mission-text p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1rem; font-size: .95rem; }
+.mission-text p:last-child { margin-bottom: 0; }
+.mission-text strong { color: var(--primary); }
+
+.mission-badges { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; }
+.mbadge {
+  background: #fff; border-radius: var(--radius-sm); padding: 1rem;
+  box-shadow: var(--shadow); text-align: center;
+  display: flex; flex-direction: column; align-items: center; gap: .5rem;
+  transition: var(--transition);
+}
+.mbadge:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.mbadge i    { font-size: 1.6rem; color: var(--primary); }
+.mbadge span { font-size: .78rem; font-weight: 600; color: var(--text-muted); }
+
+/* ── BENTO GRID ── */
+.bento-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto;
+  gap: 1.25rem;
+}
+
+/* Card principale (chef de projet) */
+.bento-main {
+  grid-column: 1; grid-row: 1;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff; border-radius: var(--radius); padding: 2.25rem;
+  display: flex; align-items: center; gap: 2rem;
+  box-shadow: var(--shadow-hover);
+  transition: transform var(--transition);
+}
+.bento-main:hover { transform: translateY(-4px); }
+.bento-main .bav {
+  width: 90px; height: 90px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.9rem; font-weight: 900; flex-shrink: 0;
+  border: 3px solid rgba(255,255,255,.3);
+}
+.bento-main .binfo h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: .25rem; }
+.bento-main .binfo .role { font-size: .9rem; color: rgba(255,255,255,.75); margin-bottom: .6rem; }
+.bento-main .binfo p { font-size: .85rem; color: rgba(255,255,255,.8); line-height: 1.7; }
+.bento-main .btn-bio { margin-top: 1rem; background: rgba(255,255,255,.2); color: #fff; border: 1px solid rgba(255,255,255,.35); }
+.bento-main .btn-bio:hover { background: rgba(255,255,255,.35); }
+
+/* Cards secondaires */
+.bento-card {
+  background: #fff; border-radius: var(--radius); padding: 1.75rem;
+  box-shadow: var(--shadow); display: flex; flex-direction: column;
+  transition: var(--transition);
+}
+.bento-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-3px); }
+.bento-card .bav {
+  width: 64px; height: 64px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem; font-weight: 800; margin-bottom: 1rem; flex-shrink: 0;
+}
+.bento-card h3 { font-size: 1rem; font-weight: 700; color: var(--primary); }
+.bento-card .role { font-size: .8rem; color: var(--text-muted); margin-bottom: .75rem; }
+.bento-card p { font-size: .83rem; color: var(--text-muted); line-height: 1.65; flex: 1; }
+
+/* contribs tags */
+.contrib-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .85rem; }
+.contrib-tag {
+  font-size: .72rem; padding: .2rem .6rem;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 12px; color: var(--text-muted);
+}
+
+/* ── ABOUT FORM ── */
+.about-form-wrap {
+  max-width: 680px; margin: 0 auto;
+  background: #fff; border-radius: var(--radius);
+  padding: 2.25rem; box-shadow: var(--shadow);
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.field { margin-bottom: 1.1rem; }
+.field label { display: block; font-size: .82rem; font-weight: 600; color: var(--text); margin-bottom: .35rem; }
+.field input, .field textarea {
+  width: 100%; padding: .6rem .9rem; border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm); background: var(--bg); font-size: .9rem;
+  transition: border-color var(--transition);
+}
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--primary); background: #fff; }
+.field input.field-err, .field textarea.field-err { border-color: #dc2626; }
+.err { font-size: .75rem; color: #dc2626; display: block; margin-top: .25rem; }
+.form-success {
+  margin-top: 1rem; padding: .75rem 1rem; background: #dcfce7;
+  border-radius: var(--radius-sm); color: #15803d; font-size: .88rem;
+  font-weight: 600; display: flex; align-items: center; gap: .5rem;
+}
+
+/* ── MODAL BENTO ── */
+.modal-bio-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.modal-bio-header .bav { width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; font-weight: 800; flex-shrink: 0; }
+.modal-bio-header h4 { font-size: 1rem; font-weight: 700; color: var(--primary); }
+.modal-bio-header p  { font-size: .82rem; color: var(--text-muted); }
+.modal-bio-body p { font-size: .88rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 1rem; }
+.modal-bio-body ul { display: flex; flex-wrap: wrap; gap: .4rem; }
+.modal-bio-body li {
+  font-size: .78rem; padding: .25rem .65rem;
+  background: #eef2ff; border-radius: 12px; color: var(--primary); font-weight: 600;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 860px) {
+  .mission-grid { grid-template-columns: 1fr; }
+  .bento-grid   { grid-template-columns: 1fr; }
+  .bento-main   { flex-direction: column; text-align: center; }
+  .form-row { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-terminal"></i> Contact</h1>
+    <p>Entrez en communication avec le département via notre interface interactive.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container contact-layout">
+
+    <!-- TERMINAL -->
+    <div class="terminal-wrap fade-in">
+      <div class="term-titlebar">
+        <div class="term-dots"><span></span><span></span><span></span></div>
+        <span class="term-title">efrei-contact — bash</span>
+        <span class="term-badge">LIVE</span>
+      </div>
+      <div class="term-body" id="termBody">
+        <!-- messages injected by JS -->
+      </div>
+      <div class="term-input-row">
+        <span class="term-prompt">visitor@efrei:~$</span>
+        <input type="text" id="termInput" class="term-input" placeholder="Tapez votre réponse..." autocomplete="off" spellcheck="false">
+      </div>
+      <div class="term-hints">
+        <span><kbd>help</kbd> aide</span>
+        <span><kbd>clear</kbd> effacer</span>
+        <span><kbd>Entrée</kbd> valider</span>
+      </div>
+    </div>
+
+    <!-- INFOS + FORMULAIRE CLASSIQUE -->
+    <div class="contact-side fade-in">
+      <div class="contact-info card">
+        <h3><i class="fas fa-map-marker-alt"></i> Nous trouver</h3>
+        <ul>
+          <li><i class="fas fa-building"></i> 30-32, av. de la République, 94800 Villejuif</li>
+          <li><i class="fas fa-phone"></i> +33 1 46 77 46 77</li>
+          <li><i class="fas fa-envelope"></i> contact@efrei.fr</li>
+          <li><i class="fas fa-clock"></i> Lun – Ven : 8h30 – 18h00</li>
+        </ul>
+        <div class="map-placeholder">
+          <i class="fas fa-map-marked-alt"></i>
+          <span>Campus EFREI Paris<br>Villejuif (94)</span>
+        </div>
+      </div>
+
+      <!-- Formulaire classique (fallback) -->
+      <div class="classic-form card" id="classicForm">
+        <div class="form-toggle-header" id="formToggle">
+          <i class="fas fa-keyboard"></i> Passer au formulaire classique
+          <i class="fas fa-chevron-down" id="formChevron"></i>
+        </div>
+        <div class="form-body" id="formBody" style="display:none">
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label>Nom complet *</label>
+              <input type="text" id="cfNom" placeholder="Jean Dupont" required>
+              <span class="err" id="errNom"></span>
+            </div>
+            <div class="field">
+              <label>Email *</label>
+              <input type="email" id="cfEmail" placeholder="jean@example.com" required>
+              <span class="err" id="errEmail"></span>
+            </div>
+            <div class="field">
+              <label>Sujet</label>
+              <select id="cfSujet">
+                <option value="">-- Choisir --</option>
+                <option>Renseignements formation</option>
+                <option>Candidature</option>
+                <option>Partenariat entreprise</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Message *</label>
+              <textarea id="cfMsg" rows="4" placeholder="Votre message..." required></textarea>
+              <span class="err" id="errMsg"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">
+              <i class="fas fa-paper-plane"></i> Envoyer
+            </button>
+            <p class="form-success" id="formSuccess" style="display:none">
+              <i class="fas fa-check-circle"></i> Message envoyé ! Nous vous répondrons sous 48h.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>EFREI Paris</h3>
+        <p>École d'ingénieurs du numérique, membre de la Conférence des Grandes Écoles.</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li>30-32, av. de la République</li>
+        <li>94800 Villejuif, France</li>
+        <li>info@efrei.fr</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet pédagogique TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/contact.js"></script>
+</body>
+</html>

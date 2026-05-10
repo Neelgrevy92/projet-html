@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vie du Département — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/vie-du-departement.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html" class="active">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-calendar-alt"></i> Vie du Département</h1>
+    <p>Actualités, événements et initiatives de notre communauté.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Filtres actualités -->
+    <div class="news-filters fade-in">
+      <button class="nf-btn active" data-filter="all">Tout</button>
+      <button class="nf-btn" data-filter="evenement">Événements</button>
+      <button class="nf-btn" data-filter="partenariat">Partenariats</button>
+      <button class="nf-btn" data-filter="inscription">Inscriptions</button>
+      <button class="nf-btn" data-filter="award">Récompenses</button>
+    </div>
+
+    <!-- GRILLE D'ACTUALITÉS -->
+    <div class="vd-grid" id="vdGrid">
+
+      <article class="vd-card fade-in" data-cat="evenement">
+        <div class="vd-img vi-red"><i class="fas fa-trophy"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-red">Événement</span><span class="vd-date">28 avr. 2026</span></div>
+          <h3>Hackathon EFREI 2026 — Résultats</h3>
+          <p>L'équipe "ByteBuilders" remporte le premier prix avec leur application de navigation urbaine accessible. 48h de code non-stop, 32 équipes en compétition.</p>
+          <a href="projet-etudiant.html" class="vd-link">Voir les projets <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="vd-card fade-in" data-cat="partenariat">
+        <div class="vd-img vi-teal"><i class="fas fa-handshake"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-cyan">Partenariat</span><span class="vd-date">15 avr. 2026</span></div>
+          <h3>Nouveau partenariat avec Google France</h3>
+          <p>EFREI et Google France signent un accord de partenariat visant à intégrer les certifications Google Cloud dans le cursus Cycle Ingénieur.</p>
+          <a href="contact.html" class="vd-link">En savoir plus <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="vd-card fade-in" data-cat="inscription">
+        <div class="vd-img vi-blue"><i class="fas fa-door-open"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-blue">Inscription</span><span class="vd-date">2 mai 2026</span></div>
+          <h3>Ouverture des inscriptions 2026-2027</h3>
+          <p>Les candidatures pour la rentrée 2026-2027 sont officiellement ouvertes pour l'ensemble des cycles : Bachelor, Ingénieur, Master et Mastère.</p>
+          <a href="cours-et-formation.html" class="vd-link">Voir les formations <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="vd-card fade-in" data-cat="evenement">
+        <div class="vd-img vi-purple"><i class="fas fa-laptop"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-purple">Workshop</span><span class="vd-date">10 mars 2026</span></div>
+          <h3>Workshop Docker & Kubernetes</h3>
+          <p>Deux jours de formation intensive sur la containerisation et l'orchestration, animés par des experts de chez OVHcloud. Ouvert aux L3 et M1.</p>
+          <a href="contact.html" class="vd-link">S'inscrire <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="vd-card fade-in" data-cat="award">
+        <div class="vd-img vi-gold"><i class="fas fa-medal"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-orange">Récompense</span><span class="vd-date">5 mars 2026</span></div>
+          <h3>EFREI classée dans le Top 10 des écoles ingénieurs numériques</h3>
+          <p>Le classement L'Étudiant 2026 place EFREI Paris parmi les dix meilleures écoles d'ingénieurs spécialisées dans le numérique en France.</p>
+          <a href="a-propos.html" class="vd-link">Notre démarche <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="vd-card fade-in" data-cat="evenement">
+        <div class="vd-img vi-green"><i class="fas fa-flag"></i></div>
+        <div class="vd-body">
+          <div class="vd-meta"><span class="badge badge-green">CTF</span><span class="vd-date">18 fév. 2026</span></div>
+          <h3>Challenge CTF Cybersécurité — Résultats</h3>
+          <p>Notre équipe EFREI Cyber remporte la 3ème place du Challenge CTF inter-écoles organisé par l'ANSSI. Félicitations aux participants !</p>
+          <a href="projet-etudiant.html" class="vd-link">Voir les projets <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Photo campus -->
+    <div class="campus-photo fade-in">
+      <img src="static/images/efrei_eleves_sur_ordinateur.jpg" alt="Étudiants EFREI sur ordinateur">
+      <div class="campus-photo-overlay">
+        <p><i class="fas fa-map-marker-alt"></i> EFREI Paris — Villejuif (94)</p>
+      </div>
+    </div>
+
+    <!-- Lien vers projets étudiants -->
+    <div class="text-center fade-in" style="margin-top:3rem">
+      <p style="color:var(--text-muted); margin-bottom:1rem">Découvrez les réalisations de nos étudiants</p>
+      <a href="projet-etudiant.html" class="btn btn-primary">
+        <i class="fas fa-code-branch"></i> Projets Étudiants
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/vie-du-departement.js"></script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espace Enseignant — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/espace-enseignant.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-lock"></i> Espace Enseignant</h1>
+    <p>Accès réservé aux membres de l'équipe pédagogique.</p>
+  </div>
+</div>
+
+<!-- PANNEAU DE CONNEXION -->
+<section class="section" id="loginSection">
+  <div class="container">
+    <div class="login-wrap fade-in">
+      <div class="login-icon"><i class="fas fa-user-shield"></i></div>
+      <h2>Identification</h2>
+      <p>Connectez-vous avec vos identifiants EFREI.</p>
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <label><i class="fas fa-user"></i> Identifiant</label>
+          <input type="text" id="loginUser" placeholder="prenom.nom@efrei.fr" autocomplete="username">
+        </div>
+        <div class="field">
+          <label><i class="fas fa-key"></i> Mot de passe</label>
+          <div class="pw-wrap">
+            <input type="password" id="loginPw" placeholder="••••••••" autocomplete="current-password">
+            <button type="button" id="pwToggle"><i class="fas fa-eye"></i></button>
+          </div>
+        </div>
+        <p class="login-hint">Identifiants de démo : <code>prof@efrei.fr</code> / <code>efrei2026</code></p>
+        <div class="login-err" id="loginErr" style="display:none">
+          <i class="fas fa-times-circle"></i> Accès refusé — identifiants incorrects.
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">
+          <i class="fas fa-sign-in-alt"></i> Se connecter
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- TABLEAU DE BORD (caché jusqu'à connexion) -->
+<section class="section" id="dashSection" style="display:none">
+  <div class="container">
+
+    <div class="dash-header fade-in">
+      <div class="dash-welcome">
+        <div class="avatar" style="width:52px;height:52px;background:var(--primary);font-size:1rem">
+          <i class="fas fa-user"></i>
+        </div>
+        <div>
+          <h2>Bienvenue, <span id="dashName">Prof.</span></h2>
+          <p id="dashDate"></p>
+        </div>
+      </div>
+      <button id="logoutBtn" class="btn btn-ghost btn-sm">
+        <i class="fas fa-sign-out-alt"></i> Déconnexion
+      </button>
+    </div>
+
+    <!-- EMPLOI DU TEMPS -->
+    <div class="dash-card fade-in" style="margin-top:2rem">
+      <div class="dash-card-header">
+        <h3><i class="fas fa-calendar-week"></i> Emploi du temps — semaine en cours</h3>
+        <button id="togglePast" class="btn btn-ghost btn-sm">
+          <i class="fas fa-eye-slash"></i> Masquer les créneaux passés
+        </button>
+      </div>
+      <div class="table-wrap">
+        <table class="timetable" id="timetable">
+          <thead>
+            <tr>
+              <th>Jour</th>
+              <th>Horaire</th>
+              <th>Matière</th>
+              <th>Salle</th>
+              <th>Groupe</th>
+              <th>Statut</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-day="1" data-hour="8">
+              <td>Lundi</td><td>08h00 – 10h00</td>
+              <td>Algorithmique avancée</td><td>C101</td><td>P2-A</td>
+              <td><span class="status-badge done">Terminé</span></td>
+            </tr>
+            <tr data-day="1" data-hour="10">
+              <td>Lundi</td><td>10h15 – 12h15</td>
+              <td>Programmation Web (TP)</td><td>Labo Info B</td><td>P3-B</td>
+              <td><span class="status-badge done">Terminé</span></td>
+            </tr>
+            <tr data-day="2" data-hour="9">
+              <td>Mardi</td><td>09h00 – 11h00</td>
+              <td>Modélisation mathématique</td><td>A205</td><td>P1-Math</td>
+              <td><span class="status-badge upcoming">À venir</span></td>
+            </tr>
+            <tr data-day="2" data-hour="14">
+              <td>Mardi</td><td>14h00 – 16h00</td>
+              <td>Cybersécurité — Cours Magistral</td><td>Amphi 1</td><td>P4-Cyber</td>
+              <td><span class="status-badge upcoming">À venir</span></td>
+            </tr>
+            <tr data-day="3" data-hour="8">
+              <td>Mercredi</td><td>08h30 – 10h30</td>
+              <td>Programmation Java</td><td>C204</td><td>P3-A</td>
+              <td><span class="status-badge upcoming">À venir</span></td>
+            </tr>
+            <tr data-day="4" data-hour="13">
+              <td>Jeudi</td><td>13h30 – 15h30</td>
+              <td>Cloud Computing & DevOps</td><td>Labo Réseau</td><td>P4-Cloud</td>
+              <td><span class="status-badge upcoming">À venir</span></td>
+            </tr>
+            <tr data-day="5" data-hour="10">
+              <td>Vendredi</td><td>10h00 – 12h00</td>
+              <td>Permanence étudiants</td><td>B301</td><td>Tous niveaux</td>
+              <td><span class="status-badge avail">Disponible</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- DOCUMENTS -->
+    <div class="dash-card fade-in" style="margin-top:1.5rem">
+      <div class="dash-card-header">
+        <h3><i class="fas fa-folder-open"></i> Documents & Ressources</h3>
+      </div>
+      <ul class="doc-list">
+        <li>
+          <div class="doc-icon pdf"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <span class="doc-name">Planning des examens S4 2026</span>
+            <span class="doc-meta">PDF · 245 Ko · mis à jour le 28/04/2026</span>
+          </div>
+          <a href="#" class="btn btn-ghost btn-sm"><i class="fas fa-download"></i> Moodle</a>
+        </li>
+        <li>
+          <div class="doc-icon xlsx"><i class="fas fa-file-excel"></i></div>
+          <div class="doc-info">
+            <span class="doc-name">Grille d'évaluation TI402</span>
+            <span class="doc-meta">XLSX · 88 Ko · mis à jour le 25/04/2026</span>
+          </div>
+          <a href="#" class="btn btn-ghost btn-sm"><i class="fas fa-download"></i> Moodle</a>
+        </li>
+        <li>
+          <div class="doc-icon pdf"><i class="fas fa-file-pdf"></i></div>
+          <div class="doc-info">
+            <span class="doc-name">Slides Cours IA — Semaine 12</span>
+            <span class="doc-meta">PDF · 3.2 Mo · mis à jour le 10/04/2026</span>
+          </div>
+          <a href="#" class="btn btn-ghost btn-sm"><i class="fas fa-download"></i> Moodle</a>
+        </li>
+        <li>
+          <div class="doc-icon zip"><i class="fas fa-file-archive"></i></div>
+          <div class="doc-info">
+            <span class="doc-name">Ressources TP Cybersécurité</span>
+            <span class="doc-meta">ZIP · 18.5 Mo · mis à jour le 05/04/2026</span>
+          </div>
+          <a href="#" class="btn btn-ghost btn-sm"><i class="fas fa-download"></i> Moodle</a>
+        </li>
+      </ul>
+    </div>
+
+    <div style="margin-top:2rem">
+      <a href="equipe-enseignante.html" class="btn btn-outline">
+        <i class="fas fa-arrow-left"></i> Retour à l'équipe
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="cours-et-formation.html">Formations</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Adresse</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/espace-enseignant.js"></script>
+</body>
+</html>

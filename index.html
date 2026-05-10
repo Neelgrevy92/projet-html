@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EFREI — Département Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-tag"><i class="fas fa-graduation-cap"></i> EFREI Paris</span>
+    <h1>Former les<br><span class="accent-text">ingénieurs</span><br>de demain</h1>
+    <p>Un département d'excellence au cœur du numérique : développement, IA, cybersécurité, réseaux et bien plus.</p>
+    <div class="hero-btns">
+      <a href="cours-et-formation.html" class="btn btn-primary"><i class="fas fa-book-open"></i> Nos formations</a>
+      <a href="a-propos.html" class="btn btn-white"><i class="fas fa-info-circle"></i> En savoir plus</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="code-window">
+      <div class="code-topbar"><span></span><span></span><span></span></div>
+      <pre><code><span class="ck">const</span> <span class="cv">efrei</span> = {
+  <span class="cp">école</span>: <span class="cs">"EFREI Paris"</span>,
+  <span class="cp">dept</span>: <span class="cs">"Informatique"</span>,
+  <span class="cp">formations</span>: [
+    <span class="cs">"Bachelor"</span>, <span class="cs">"Master"</span>,
+    <span class="cs">"Cycle Ingénieur"</span>
+  ],
+  <span class="cp">insertion</span>: <span class="cn">97</span><span class="ck">%</span>,
+  <span class="cp">avenir</span>: <span class="cs">"Brillant ✦"</span>
+};</code></pre>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat"><span class="stat-n">3 200+</span><span class="stat-l">Étudiants</span></div>
+      <div class="stat"><span class="stat-n">180+</span><span class="stat-l">Enseignants</span></div>
+      <div class="stat"><span class="stat-n">6</span><span class="stat-l">Formations</span></div>
+      <div class="stat"><span class="stat-n">97%</span><span class="stat-l">Insertion pro</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Découvrez le département</h2>
+      <div class="underline"></div>
+      <p>Enseignement, recherche et vie étudiante au sein d'un environnement technologique de pointe.</p>
+    </div>
+    <div class="features-grid">
+      <a href="equipe-enseignante.html" class="feat-card fade-in">
+        <div class="feat-icon" style="background:#0d1b6e"><i class="fas fa-chalkboard-teacher"></i></div>
+        <h3>Équipe enseignante</h3>
+        <p>Enseignants-chercheurs, intervenants pros et équipe administrative dédiés à votre réussite.</p>
+        <span class="feat-more">Découvrir <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="cours-et-formation.html" class="feat-card fade-in">
+        <div class="feat-icon" style="background:#e8370e"><i class="fas fa-laptop-code"></i></div>
+        <h3>Cours & Formations</h3>
+        <p>Bachelor, Master, Cycle Ingénieur, Mastère Spécialisé — trouvez le parcours fait pour vous.</p>
+        <span class="feat-more">Découvrir <i class="fas fa-arrow-right"></i></span>
+      </a>
+      <a href="vie-du-departement.html" class="feat-card fade-in">
+        <div class="feat-icon" style="background:#0891b2"><i class="fas fa-calendar-alt"></i></div>
+        <h3>Vie du département</h3>
+        <p>Hackathons, projets étudiants, partenariats et actualités de notre communauté.</p>
+        <span class="feat-more">Découvrir <i class="fas fa-arrow-right"></i></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="section" style="background:#fff; padding: 4rem 0;">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Dernières actualités</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="news-grid">
+      <article class="news-card fade-in">
+        <div class="news-img ni-blue"><i class="fas fa-door-open"></i></div>
+        <div class="news-body">
+          <span class="badge badge-blue">Inscription</span>
+          <h4>Ouverture des inscriptions 2026-2027</h4>
+          <p>Les candidatures pour la prochaine rentrée sont ouvertes. Rejoignez-nous !</p>
+          <span class="news-date"><i class="fas fa-calendar-day"></i> 2 mai 2026</span>
+        </div>
+      </article>
+      <article class="news-card fade-in">
+        <div class="news-img ni-red"><i class="fas fa-trophy"></i></div>
+        <div class="news-body">
+          <span class="badge badge-red">Événement</span>
+          <h4>Hackathon EFREI 2026 — Résultats</h4>
+          <p>Félicitations à l'équipe "ByteBuilders" pour leur projet primé lors du Hackathon annuel.</p>
+          <span class="news-date"><i class="fas fa-calendar-day"></i> 28 avril 2026</span>
+        </div>
+      </article>
+      <article class="news-card fade-in">
+        <div class="news-img ni-teal"><i class="fas fa-handshake"></i></div>
+        <div class="news-body">
+          <span class="badge badge-cyan">Partenariat</span>
+          <h4>Nouveau partenariat avec Google France</h4>
+          <p>EFREI renforce sa collaboration avec Google autour de l'IA et du Cloud Computing.</p>
+          <span class="news-date"><i class="fas fa-calendar-day"></i> 15 avril 2026</span>
+        </div>
+      </article>
+    </div>
+    <div class="text-center" style="margin-top:2rem">
+      <a href="vie-du-departement.html" class="btn btn-outline">Toutes les actualités <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section fade-in">
+  <div class="container cta-inner">
+    <h2>Prêt à rejoindre EFREI ?</h2>
+    <p>Candidatez maintenant et intégrez l'une de nos formations d'excellence.</p>
+    <div class="cta-btns">
+      <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+      <a href="cours-et-formation.html" class="btn btn-cta-outline">Voir les formations</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>EFREI Paris</h3>
+        <p>École d'ingénieurs du numérique, membre de la Conférence des Grandes Écoles depuis 1936.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="a-propos.html">À Propos</a></li>
+          <li><a href="equipe-enseignante.html">Équipe</a></li>
+          <li><a href="cours-et-formation.html">Formations</a></li>
+          <li><a href="vie-du-departement.html">Actualités</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+          <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Adresse</h4>
+        <ul>
+          <li>30-32, av. de la République</li>
+          <li>94800 Villejuif, France</li>
+          <li>info@efrei.fr</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 EFREI Paris — Projet pédagogique TI402. Tous droits réservés.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+</body>
+</html>

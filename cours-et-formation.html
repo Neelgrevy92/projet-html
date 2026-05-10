@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cours & Formations — EFREI Informatique</title>
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/cours-et-formation.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">
+    <div class="nav-logo">EFREI</div>
+    <span>Département Informatique</span>
+  </div>
+  <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="a-propos.html">À Propos</a></li>
+    <li><a href="equipe-enseignante.html">Équipe</a></li>
+    <li><a href="vie-du-departement.html">Vie du Dept.</a></li>
+    <li><a href="cours-et-formation.html" class="active">Formations</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <h1><i class="fas fa-graduation-cap"></i> Cours & Formations</h1>
+    <p>Découvrez nos parcours du Bac+3 au Bac+6, conçus pour les défis du numérique de demain.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Nos cycles de formation</h2>
+      <div class="underline"></div>
+      <p>Cliquez sur un cycle pour dérouler le programme détaillé.</p>
+    </div>
+
+    <!-- ACCORDÉON CYCLES -->
+    <div class="accordion" id="accordion">
+
+      <!-- BACHELOR -->
+      <div class="acc-item fade-in" data-cycle="bachelor">
+        <button class="acc-header">
+          <div class="acc-icon" style="background:#0d1b6e"><i class="fas fa-laptop-code"></i></div>
+          <div class="acc-info">
+            <span class="acc-title">Bachelor Informatique</span>
+            <span class="acc-meta">Bac+3 · 180 ECTS · 3 ans</span>
+          </div>
+          <span class="badge badge-blue">Bac+3</span>
+          <i class="fas fa-chevron-down acc-chevron"></i>
+        </button>
+        <div class="acc-body">
+          <p>Formation fondamentale couvrant les bases de l'informatique, du développement web et mobile, ainsi que les méthodes de gestion de projet. Organisée sur 3 années (P1 → P3).</p>
+          <div class="modules-grid">
+            <div class="module-tag">Algorithmique</div>
+            <div class="module-tag">Programmation Web</div>
+            <div class="module-tag">Programmation Java</div>
+            <div class="module-tag">Base de données</div>
+            <div class="module-tag">Réseaux</div>
+            <div class="module-tag">Modélisation mathématique</div>
+            <div class="module-tag">Physique appliquée</div>
+            <div class="module-tag">Gestion de Projet</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:1rem">En savoir plus <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- CYCLE INGÉNIEUR -->
+      <div class="acc-item fade-in" data-cycle="ingenieur">
+        <button class="acc-header">
+          <div class="acc-icon" style="background:#e8370e"><i class="fas fa-microchip"></i></div>
+          <div class="acc-info">
+            <span class="acc-title">Cycle Ingénieur</span>
+            <span class="acc-meta">Bac+5 · 300 ECTS · 5 ans (P1 → P5)</span>
+          </div>
+          <span class="badge badge-red">Bac+5</span>
+          <i class="fas fa-chevron-down acc-chevron"></i>
+        </button>
+        <div class="acc-body">
+          <p>Cursus ingénieur complet avec spécialisation en P4 et P5. Stage ingénieur de 6 mois en fin de cursus. 4 filières au choix pour approfondir votre expertise :</p>
+
+          <div class="filieres-grid">
+            <div class="filiere-card">
+              <div class="filiere-num">01</div>
+              <div class="filiere-info">
+                <h4><i class="fas fa-network-wired"></i> Filière Information Technology</h4>
+                <p>Architecture logicielle, systèmes distribués, cloud computing et développement full-stack avancé.</p>
+                <div class="modules-grid" style="margin-top:.6rem">
+                  <div class="module-tag">Architecture SI</div>
+                  <div class="module-tag">Cloud & DevOps</div>
+                  <div class="module-tag">APIs & Microservices</div>
+                </div>
+              </div>
+            </div>
+            <div class="filiere-card">
+              <div class="filiere-num">02</div>
+              <div class="filiere-info">
+                <h4><i class="fas fa-shield-alt"></i> Filière Sécurité et Réseaux</h4>
+                <p>Cybersécurité défensive et offensive, cryptographie, administration réseau et audit SSI.</p>
+                <div class="modules-grid" style="margin-top:.6rem">
+                  <div class="module-tag">Ethical Hacking</div>
+                  <div class="module-tag">SIEM / SOC</div>
+                  <div class="module-tag">Cryptographie</div>
+                </div>
+              </div>
+            </div>
+            <div class="filiere-card">
+              <div class="filiere-num">03</div>
+              <div class="filiere-info">
+                <h4><i class="fas fa-brain"></i> Filière Data Science</h4>
+                <p>Intelligence artificielle, machine learning, big data et modélisation statistique avancée.</p>
+                <div class="modules-grid" style="margin-top:.6rem">
+                  <div class="module-tag">Deep Learning</div>
+                  <div class="module-tag">Big Data</div>
+                  <div class="module-tag">NLP</div>
+                </div>
+              </div>
+            </div>
+            <div class="filiere-card">
+              <div class="filiere-num">04</div>
+              <div class="filiere-info">
+                <h4><i class="fas fa-microchip"></i> Filière Systèmes Embarqués</h4>
+                <p>Programmation bas niveau, systèmes temps réel, IoT, robotique et interfaces matériel-logiciel.</p>
+                <div class="modules-grid" style="margin-top:.6rem">
+                  <div class="module-tag">Programmation C</div>
+                  <div class="module-tag">RTOS</div>
+                  <div class="module-tag">IoT & Capteurs</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:1.5rem">En savoir plus <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- MASTÈRE SPÉCIALISÉ -->
+      <div class="acc-item fade-in" data-cycle="mastere">
+        <button class="acc-header">
+          <div class="acc-icon" style="background:#0891b2"><i class="fas fa-shield-alt"></i></div>
+          <div class="acc-info">
+            <span class="acc-title">Mastère Spécialisé Cybersécurité</span>
+            <span class="acc-meta">Bac+6 · 75 ECTS · 1 an</span>
+          </div>
+          <span class="badge badge-cyan">Bac+6</span>
+          <i class="fas fa-chevron-down acc-chevron"></i>
+        </button>
+        <div class="acc-body">
+          <p>Mastère accrédité par la Conférence des Grandes Écoles. Formation professionnalisante à destination des experts en sécurité des systèmes d'information.</p>
+          <div class="modules-grid">
+            <div class="module-tag">Ethical Hacking</div>
+            <div class="module-tag">SIEM & SOC</div>
+            <div class="module-tag">Forensique numérique</div>
+            <div class="module-tag">Droit du numérique</div>
+            <div class="module-tag">Audit SSI</div>
+            <div class="module-tag">Thèse professionnelle</div>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="margin-top:1rem">En savoir plus <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div><!-- /accordion -->
+  </div>
+</section>
+
+<!-- TABLEAU COMPARATIF -->
+<section class="section" style="background:#fff; padding: 4rem 0;">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Tableau comparatif</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="table-wrap fade-in">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Formation</th>
+            <th>Niveau</th>
+            <th>Durée</th>
+            <th>ECTS</th>
+            <th>Débouchés principaux</th>
+            <th>Alternance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bachelor</strong></td>
+            <td><span class="badge badge-blue">Bac+3</span></td>
+            <td>3 ans (P1–P3)</td>
+            <td>180</td>
+            <td>Dev Web, Analyste, Technicien</td>
+            <td><i class="fas fa-check-circle" style="color:#15803d"></i> Oui</td>
+          </tr>
+          <tr>
+            <td><strong>Cycle Ingénieur</strong></td>
+            <td><span class="badge badge-red">Bac+5</span></td>
+            <td>5 ans (P1–P5)</td>
+            <td>300</td>
+            <td>Ingénieur, Chef de projet, Architecte</td>
+            <td><i class="fas fa-check-circle" style="color:#15803d"></i> Oui</td>
+          </tr>
+          <tr>
+            <td><strong>Mastère Spécialisé</strong></td>
+            <td><span class="badge badge-cyan">Bac+6</span></td>
+            <td>1 an</td>
+            <td>75</td>
+            <td>RSSI, Consultant SSI, Analyste SOC</td>
+            <td><i class="fas fa-check-circle" style="color:#15803d"></i> Oui</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CALCULATEUR ECTS -->
+    <div class="ects-calc fade-in">
+      <h3><i class="fas fa-calculator"></i> Calculateur d'ECTS</h3>
+      <p>Cochez les modules que vous souhaitez valider et estimez votre total de crédits.</p>
+      <div class="ects-modules" id="ectsModules">
+        <label class="ects-check"><input type="checkbox" value="6"> Algorithmique (6 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="6"> Programmation Web (6 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="6"> Programmation Java (6 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="4"> Base de données (4 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="5"> Réseaux & Systèmes (5 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="4"> Modélisation mathématique (4 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="3"> Physique appliquée (3 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="6"> Intelligence Artificielle (6 ECTS)</label>
+        <label class="ects-check"><input type="checkbox" value="5"> Cloud & DevOps (5 ECTS)</label>
+      </div>
+      <div class="ects-total">
+        Total sélectionné : <strong id="ectsCount">0</strong> / 45 ECTS
+        <div class="ects-bar"><div class="ects-fill" id="ectsFill"></div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PHOTO SECTION -->
+<section class="photo-banner">
+  <img src="static/images/efrei_eleves_sur_ordinateur.jpg" alt="Étudiants EFREI en cours d'informatique">
+  <div class="photo-overlay">
+    <p>« Former des ingénieurs capables de concevoir les systèmes numériques de demain. »</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><h3>EFREI Paris</h3><p>École d'ingénieurs du numérique.</p></div>
+      <div class="footer-col"><h4>Navigation</h4><ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="equipe-enseignante.html">Équipe</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Ressources</h4><ul>
+        <li><a href="espace-enseignant.html">Espace Enseignant</a></li>
+        <li><a href="projet-etudiant.html">Projets Étudiants</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Adresse</h4><ul>
+        <li>30-32, av. de la République</li><li>94800 Villejuif</li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 EFREI Paris — Projet TI402.</p></div>
+  </div>
+</footer>
+
+<script src="scripts/global.js"></script>
+<script src="scripts/cours-et-formation.js"></script>
+</body>
+</html>
